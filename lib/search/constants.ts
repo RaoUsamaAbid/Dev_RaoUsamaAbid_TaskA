@@ -1,0 +1,10 @@
+export const MAX_RESULTS = 3;
+export const MIN_SUMMARY_SENTENCES = 2;
+export const MAX_SUMMARY_SENTENCES = 3;
+export const SNIPPET_HEADROOM = 40;
+export const SNIPPET_TAILROOM = 100;
+export const SNIPPET_FALLBACK_LENGTH = 140;
+export const TITLE_MATCH_WEIGHT = 2;
+export const BODY_MATCH_WEIGHT = 1;
+export const BODY_CONTAINS_BONUS = 2;
+export const TITLE_CONTAINS_BONUS = 3;
